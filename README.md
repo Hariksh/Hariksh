@@ -1,216 +1,300 @@
- <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:050505,50:101510,100:1b260d&height=260&section=header&text=HARIKSH%20SURYAWANSHI&fontSize=52&fontColor=B3FF00&animation=fadeIn&fontAlignY=43&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%2FML%20%7C%20BACKEND%20SYSTEMS&descSize=14&descColor=999999&descAlignY=65"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:050505,40:101610,100:1B260D&height=260&section=header&text=HARIKSH.SYS&fontSize=65&fontColor=B3FF00&animation=fadeIn&fontAlignY=43&desc=SOFTWARE%20ENGINEERING%20%2F%20AI%20ENGINEERING%20%2F%20SYSTEMS&descSize=14&descColor=999999&descAlignY=67"/>
 
 <div align="center">
 
-### Building intelligent systems. Engineering real-world solutions.
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3000&pause=1000&color=B3FF00&center=true&vCenter=true&width=600&lines=Engineering+backend+systems;Building+practical+AI%2FML+applications;Exploring+agentic+AI+and+system+design;Turning+ideas+into+working+software)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=2800&pause=900&color=B3FF00&center=true&vCenter=true&width=650&lines=Building+intelligent+systems.;Engineering+real-world+solutions.;Exploring+AI%2C+backend+systems+%26+architecture.;Turning+ideas+into+working+software.)](https://git.io/typing-svg)
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Hariksh-181717?style=flat-square&logo=github)](https://github.com/Hariksh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hariksh-suryawanshi-318a65314/)
-[![Profile Views](https://komarev.com/ghpvc/?username=Hariksh&style=flat-square&color=B3FF00&label=PROFILE+VIEWS)](https://github.com/Hariksh)
+<img src="https://komarev.com/ghpvc/?username=Hariksh&style=flat-square&color=B3FF00&label=PROFILE+VIEWS" />
+<img src="https://img.shields.io/github/followers/Hariksh?style=flat-square&color=B3FF00&labelColor=111111&label=FOLLOWERS" />
+<img src="https://img.shields.io/github/stars/Hariksh?style=flat-square&color=B3FF00&labelColor=111111&label=STARS" />
 
 </div>
 
 ---
 
-## `00 / ABOUT`
+<table width="100%">
+<tr>
+<td width="60%" valign="top">
 
-I'm **Hariksh Suryawanshi**, an Artificial Intelligence and Machine Learning undergraduate at Newton School of Technology, ADYPU, Pune.
+### `01 / SYSTEM.IDENTITY`
 
-I'm interested in building software that solves practical problems, particularly at the intersection of backend engineering and AI.
+**Hariksh Suryawanshi**
 
-My work involves developing APIs, designing backend workflows, integrating AI capabilities, and building full-stack applications. I enjoy understanding how systems work internally rather than simply making them function on the surface.
+Software engineering student focused on backend development, AI/ML applications and product engineering.
 
-```python
-class Hariksh:
-    def __init__(self):
-        self.role = "Software Engineer in the making"
-        self.education = "B.Tech AI & ML | 2024–2028"
-        self.location = "Pune, India"
+Currently pursuing B.Tech in Artificial Intelligence & Machine Learning at Newton School of Technology, ADYPU, Pune.
 
-        self.focus = [
-            "Backend Engineering",
-            "AI/ML Applications",
-            "Agentic AI Systems",
-            "System Design",
-            "Full-Stack Development"
-        ]
+I enjoy understanding how systems work, designing backend workflows and building practical applications with AI.
 
-        self.currently_building = [
-            "ForgeFlow AI",
-            "HARIKSH.SYS Portfolio"
-        ]
+</td>
+<td width="40%" valign="top">
 
-        self.philosophy = (
-            "Understand the problem. "
-            "Engineer the solution. "
-            "Build with purpose."
-        )
+### `SYSTEM.METADATA`
+
+```yaml
+name: Hariksh
+location: Pune, India
+education: B.Tech AI & ML
+graduation: 2028
+
+primary_focus:
+  - Backend Engineering
+  - AI Engineering
+  - System Design
+  - Product Development
+
+status: Building & Learning
 ```
 
-## `01 / ENGINEERING STACK`
+</td>
+</tr>
+</table>
 
-**Languages**
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+## `02 / ENGINEERING.MODULES`
 
-**Frontend & Application Development**
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+**[01] LANGUAGES**
 
-**Backend & Databases**
+![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=B3FF00)
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=B3FF00)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=B3FF00)
+![SQL](https://img.shields.io/badge/SQL-111111?style=flat-square&logo=postgresql&logoColor=B3FF00)
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**[02] FRONTEND**
 
-**AI / ML & Intelligent Systems**
+![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=B3FF00)
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=next.js&logoColor=B3FF00)
+![Tailwind](https://img.shields.io/badge/Tailwind-111111?style=flat-square&logo=tailwindcss&logoColor=B3FF00)
+![Three.js](https://img.shields.io/badge/Three.js-111111?style=flat-square&logo=threedotjs&logoColor=B3FF00)
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-**Infrastructure & Developer Tools**
+**[03] BACKEND & DATA**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=B3FF00)
+![Express](https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=B3FF00)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=B3FF00)
+![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=B3FF00)
 
-## `02 / SELECTED PROJECTS`
+**[04] AI & INFRASTRUCTURE**
 
-A selection of systems and applications I'm building and contributing to.
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=B3FF00)
+![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=B3FF00)
+![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=B3FF00)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111111?style=flat-square&logo=githubactions&logoColor=B3FF00)
 
-### 01 — ForgeFlow AI
+</td>
+</tr>
+</table>
 
-**Agentic AI Platform | In Development**
+---
 
-A Jira-to-code agentic development platform designed to help developers move from issue descriptions to structured implementation workflows.
+## `03 / PROJECT.REGISTRY`
 
-- Converts Jira tickets into actionable development plans.
-- Uses an approval-based workflow before code execution.
-- Creates isolated cloud workspaces for development.
-- Supports automated implementation and testing workflows.
-- Keeps the developer in control before changes are pushed.
+*Selected engineering projects and ongoing development.*
 
-`Python` `TypeScript` `PostgreSQL` `Agentic AI` `Docker`
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-### 02 — FitFunda / Fifi AI
+### `FF / 001`
 
-**Product Development & AI Engineering | Internship**
+### ForgeFlow AI
 
-Contributed to product development at Vrattanta Endurance & Sports Pvt. Ltd. (FitFunda).
+**Agentic Development Platform**
 
-Areas of contribution:
+A Jira-to-code platform designed to turn development tickets into structured, approval-based implementation workflows.
 
-- Backend APIs and cross-service integrations.
-- Athlete Passport features and data synchronization.
-- Feature flags, privacy controls and access handling.
-- Fifi AI: document-based RAG and question-answering workflows.
-- PDF ingestion, semantic chunking, embeddings and vector search.
+- Ticket understanding and planning
+- Human-approved execution
+- Isolated development workspaces
+- Automated implementation and testing
+- Developer-controlled push workflow
 
-`Python` `Backend Engineering` `RAG` `PostgreSQL` `pgvector` `LLMs`
+`Python` `TypeScript` `PostgreSQL` `Agentic AI`
 
-### 03 — Adaptive Fitness AI Chatbot
+<sub>STATUS: IN DEVELOPMENT</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### `FIT / 002`
+
+### FitFunda & Fifi AI
+
+**Product Development / AI Engineering**
+
+Contributions to a sports and fitness platform, including backend integrations and AI-powered document question answering.
+
+- Athlete Passport integrations
+- Backend APIs and service proxies
+- Privacy controls and feature flags
+- PDF ingestion and semantic chunking
+- Embeddings and vector search
+
+`Python` `PostgreSQL` `pgvector` `RAG` `LLMs`
+
+<sub>STATUS: INTERNSHIP CONTRIBUTIONS</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### `AIML / 003`
+
+### Adaptive Fitness AI Chatbot
 
 **AI-Powered Fitness Application**
 
-An AI-assisted fitness application designed to provide personalized fitness guidance and conversational interactions.
+A conversational fitness application built to provide AI-assisted fitness guidance.
 
-- Conversational fitness assistance.
-- Gemini-powered AI integration.
-- Full-stack application architecture.
-- Mobile application development.
+- AI-powered conversations
+- Gemini integration
+- Full-stack application development
+- Mobile application experience
 
-`React Native` `Expo` `Node.js` `Express` `MongoDB` `Gemini`
+`React Native` `Expo` `Node.js` `MongoDB` `Gemini`
 
-### 04 — HARIKSH.SYS
+<sub>STATUS: PROJECT</sub>
 
-**Interactive 3D Developer Portfolio | In Development**
+</td>
+<td width="50%" valign="top">
 
-An interactive 3D portfolio designed as an explorable digital environment rather than a traditional static developer website.
+### `SYS / 004`
 
-- Interactive 3D world and character navigation.
-- Dedicated engineering and project environments.
-- Recruiter-focused navigation experience.
-- Interactive AI/ML learning experiences and mini-games.
-- Immersive presentation of projects and engineering work.
+### HARIKSH.SYS
 
-`Next.js` `React Three Fiber` `Three.js` `Rapier` `GSAP` `TypeScript`
+**Interactive 3D Portfolio**
+
+An interactive engineering environment designed to make a developer portfolio explorable.
+
+- 3D world and character navigation
+- Interactive engineering environments
+- Recruiter-focused navigation
+- AI/ML experiences and mini-games
+- Immersive project presentation
+
+`Next.js` `Three.js` `R3F` `Rapier` `GSAP`
+
+<sub>STATUS: IN DEVELOPMENT</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## `03 / CURRENT FOCUS`
+## `04 / SYSTEM.ARCHITECTURE`
 
-```text
-[01] BACKEND ENGINEERING
-     API design · Database architecture · Distributed systems
+```mermaid
+flowchart TD
+    A["HARIKSH.SYS"] --> B["Backend Engineering"]
+    A --> C["AI Engineering"]
+    A --> D["Product Engineering"]
 
-[02] AI ENGINEERING
-     RAG · LLM integration · Agentic workflows · MLOps
+    B --> E["APIs / Databases / System Design"]
+    C --> F["RAG / LLMs / Agentic Systems"]
+    D --> G["Full-Stack / Application Development"]
 
-[03] SOFTWARE FUNDAMENTALS
-     Data structures · Algorithms · Object-oriented design
+    E --> H["ForgeFlow AI"]
+    F --> H
+    G --> I["FitFunda / Portfolio"]
 
-[04] SYSTEM DESIGN
-     Scalability · Reliability · Performance · Architecture
-
-[05] INFRASTRUCTURE
-     Docker · CI/CD · Cloud deployment · Linux
+    style A fill:#182016,stroke:#B3FF00,color:#B3FF00
+    style B fill:#111711,stroke:#657A50,color:#FFFFFF
+    style C fill:#111711,stroke:#657A50,color:#FFFFFF
+    style D fill:#111711,stroke:#657A50,color:#FFFFFF
+    style H fill:#17220F,stroke:#B3FF00,color:#FFFFFF
+    style I fill:#17220F,stroke:#B3FF00,color:#FFFFFF
 ```
 
-I'm focused on strengthening engineering fundamentals while building practical systems that combine software development and AI.
+---
 
-## `04 / GITHUB ACTIVITY`
+## `05 / ACTIVE.PROCESSES`
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+**ENGINEERING FUNDAMENTALS**
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- System Design
+- Database Design
+- Problem Solving
+
+</td>
+<td width="50%" valign="top">
+
+**CURRENT EXPLORATION**
+
+- Retrieval-Augmented Generation
+- Agentic AI Workflows
+- LLM Integration
+- MLOps Fundamentals
+- Cloud & DevOps
+
+</td>
+</tr>
+</table>
+
+---
+
+## `06 / SYSTEM.TELEMETRY`
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hariksh&bg_color=0d0d0d&color=b3ff00&line=b3ff00&point=ffffff&area=true&hide_border=true&area_color=b3ff0022"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hariksh&bg_color=080B08&color=B3FF00&line=8FAA61&point=FFFFFF&area=true&area_color=293B20&hide_border=true&custom_title=CONTRIBUTION%20TIMELINE"/>
+
+<br/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Hariksh&show_icons=true&hide_border=true&bg_color=080B08&title_color=B3FF00&icon_color=B3FF00&text_color=A1A1AA&include_all_commits=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hariksh&layout=compact&hide_border=true&bg_color=080B08&title_color=B3FF00&text_color=A1A1AA"/>
 
 <br/><br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Hariksh&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=b3ff00&icon_color=b3ff00&text_color=aaaaaa&include_all_commits=true"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hariksh&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=b3ff00&text_color=aaaaaa"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Hariksh&theme=dark&hide_border=true&background=0d0d0d&stroke=1a1a1a&ring=b3ff00&fire=b3ff00&currStreakLabel=b3ff00&sideLabels=aaaaaa&dates=777777&currStreakNum=ffffff&sideNums=ffffff"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=Hariksh&theme=dark&hide_border=true&background=080B08&stroke=293529&ring=B3FF00&fire=B3FF00&currStreakLabel=B3FF00&sideLabels=AAAAAA&dates=777777&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
 
 </div>
 
-## `05 / BEYOND THE CODE`
+---
 
-- Exploring emerging AI engineering techniques and architectures.
-- Solving DSA problems and improving problem-solving skills.
-- Experimenting with new developer tools and technologies.
-- Participating in open-source development and collaborative projects.
+## `07 / BUILD.PHILOSOPHY`
 
-## `06 / LET'S CONNECT`
+```text
+01  Understand the problem before writing the solution.
+02  Build systems, not just features.
+03  Prefer clarity over unnecessary complexity.
+04  Learn continuously. Experiment deliberately.
+05  Engineer software that solves real problems.
+```
 
-I'm always interested in meaningful engineering discussions, collaborative projects, and opportunities to learn and build.
+---
+
+## `08 / ESTABLISH.CONNECTION`
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hariksh-suryawanshi-318a65314/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hariksh2007@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Hariksh/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hariksh)
+**Open to meaningful engineering conversations and collaborative projects.**
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=B3FF00)](https://www.linkedin.com/in/hariksh-suryawanshi-318a65314/)
+[![Email](https://img.shields.io/badge/EMAIL-Contact-111111?style=for-the-badge&logo=gmail&logoColor=B3FF00)](mailto:hariksh2007@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-Profile-111111?style=for-the-badge&logo=leetcode&logoColor=B3FF00)](https://leetcode.com/u/Hariksh/)
+[![GitHub](https://img.shields.io/badge/GITHUB-Follow-111111?style=for-the-badge&logo=github&logoColor=B3FF00)](https://github.com/Hariksh)
 
 <br/>
 
@@ -222,12 +306,14 @@ I'm always interested in meaningful engineering discussions, collaborative proje
 
 <div align="center">
 
-### ENGINEER WITH INTENT. BUILD WITH PURPOSE.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,60:101810,100:B3FF00&height=110&section=footer"/>
+
+**HARIKSH.SYS**
+
+<sub>ENGINEER WITH INTENT. BUILD WITH PURPOSE.</sub>
 
 <sub>Still learning. Still building. Always improving.</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,60:111811,100:B3FF00&height=100&section=footer"/>
-
 </div>
 
-<!-- HARIKSH.SYS | Profile README -->
+<!-- HARIKSH.SYS | SYSTEM PROFILE | 2026 -->
